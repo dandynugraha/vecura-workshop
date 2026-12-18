@@ -2,13 +2,14 @@
 const REF = 'MUHAMMADDANDY-VCF26';
 const CONTENT = [
 
-{ cls: 'hero', html: `<div class="wrap">
-  <img class="mascot" src="assets/image4.png" style="right:6%;top:8%;width:min(22vw,230px)">
-  <img class="mascot" src="assets/image6.png" style="right:1%;bottom:0;width:min(26vw,330px);opacity:.96">
+{ cls: 'hero', html: `<div class="wrap split">
+  <div>
   <div class="kick">Vecura Community Meetup in Bogor</div>
   <h1>No-Code Docking <span>with AI</span></h1>
   <p class="lead" style="max-width:640px">How do we find a new medicine faster, and can we try it ourselves today?</p>
   <p class="small" style="margin-top:1.2em"><i>Hosted by Muhammad Dandy Nugraha, Vecura Campus Friend 2026 (student ambassador) · Bioinformatics, IPB University</i></p>
+  </div>
+  <div class="art"><img src="assets/image4.png" class="deco"><img src="assets/image6.png"></div>
 </div>` },
 
 { html: `<div class="wrap">
@@ -26,9 +27,8 @@ const CONTENT = [
     <h1>How long did it take to make the COVID-19 vaccine?</h1>
     <p style="margin-top:.6em"><b>Guess first. Shout it out!</b></p>
   </div>
-  <div class="center" style="position:relative">
-    <img src="assets/image17.png" style="width:min(26vw,200px)">
-    <img src="assets/image16.png" style="width:min(34vw,280px);display:block;margin:-6% auto 0">
+  <div class="center">
+    <img src="assets/image16.png" style="width:min(30vw,250px);display:block;margin:0 auto">
     <div class="f pop"><div style="font-size:clamp(26px,4.4vw,52px);font-weight:700;color:var(--teal)">About 11 months</div></div>
     <p class="small f" style="margin-top:.6em">Virus genome shared in Jan 2020 → first emergency approvals in Dec 2020</p>
   </div>
@@ -65,28 +65,32 @@ const CONTENT = [
   </div>
 </div>` },
 
-{ html: `<div class="wrap" style="position:relative">
-  <img class="mascot" src="assets/image8.png" style="right:1%;bottom:-2%;width:min(26vw,300px)">
-  <img class="mascot" src="assets/image17.png" style="right:26%;top:2%;width:min(20vw,180px)">
-  <h1 class="tl" style="max-width:720px">Have you ever heard of <span class="g">molecular docking?</span></h1>
-  <p class="lead f" style="margin-top:1.2em">Raise your hand if yes.<br>Keep it up if you have actually <span class="b">run one</span>.</p>
+{ html: `<div class="wrap split">
+  <div>
+    <h1 class="tl">Have you ever heard of <span class="g">molecular docking?</span></h1>
+    <p class="lead f" style="margin-top:1.2em">Raise your hand if yes.<br>Keep it up if you have actually <span class="b">run one</span>.</p>
+  </div>
+  <div class="art"><img src="assets/image17.png" class="deco" style="max-width:190px"><img src="assets/image8.png"></div>
 </div>` },
 
 { cls: 'lockkey', html: `<div class="wrap">
   <h2 class="t">DOCKING = A <span class="g">LOCK AND KEY</span> TEST</h2>
-  <div class="lk">
-    <div class="prot"></div><div class="pocket"></div><div class="key"></div>
-    <div class="dash f"></div>
-    <div style="position:absolute;left:0;top:4%;max-width:34%">
-      <p class="lead"><b class="tl">Docking:</b> the computer tries the key in many positions and <span class="b">scores</span> each fit.</p>
-      <div class="f" style="margin-top:1em"><p class="lead"><b class="tl">Best fit found</b><br>Score: <b>−8.4 kcal/mol</b></p>
-      <p class="small">More negative = stronger predicted binding. Example numbers only.</p></div>
+  <div class="split lkwrap">
+    <div>
+      <p class="small" style="letter-spacing:.14em;color:var(--green);font-weight:600">THE IDEA</p>
+      <p class="lead" style="margin-top:.4em">The computer tries the key in many positions and <span class="b">scores</span> each fit.</p>
+      <div class="card f" style="margin-top:1.1em">
+        <p><b class="tl">Best fit found</b></p>
+        <p style="font-size:clamp(22px,3.4vw,40px);font-weight:700;color:var(--green);line-height:1.15">&minus;8.4 kcal/mol</p>
+        <p class="small">more negative = stronger predicted binding</p>
+      </div>
     </div>
-    <div style="position:absolute;left:4%;bottom:0;width:22%;text-align:center">
-      <p><b class="g">MOLECULE</b></p><p class="small">the key: a drug or a plant compound</p>
-    </div>
-    <div style="position:absolute;right:10%;bottom:4%;width:30%;text-align:center">
-      <p><b class="tl">PROTEIN</b></p><p class="small">the lock, e.g. a bacterial enzyme</p>
+    <div>
+      <div class="lk"><div class="prot"></div><div class="pocket"></div><div class="key"></div><div class="dash f"></div></div>
+      <div class="grid g2" style="margin-top:.8em">
+        <p class="center small"><b class="g" style="font-size:1.15em">MOLECULE</b><br>the key: a drug or a plant compound</p>
+        <p class="center small"><b class="tl" style="font-size:1.15em">PROTEIN</b><br>the lock: an enzyme of a bacterium, a virus or a plant</p>
+      </div>
     </div>
   </div>
 </div>`, dock: true },
@@ -143,10 +147,9 @@ const CONTENT = [
   <div class="card dark f pop" style="margin-top:1.2em"><p class="center">For most students: a <span class="b">paid course</span>, or wait until <span class="b">grad school</span>.</p></div>
 </div>` },
 
-{ html: `<div class="wrap" style="position:relative">
-  <img class="mascot" src="assets/image23.png" style="left:2%;bottom:0;width:min(34vw,400px)">
-  <img class="mascot" src="assets/image9.png" style="left:16%;top:4%;width:min(14vw,130px)">
-  <h1 class="tl" style="max-width:660px;margin-left:auto;text-align:right">What if you could just <span class="g">describe</span> what you want, in plain English?</h1>
+{ html: `<div class="wrap split rev">
+  <div class="art"><img src="assets/image9.png" class="deco" style="max-width:120px"><img src="assets/image23.png"></div>
+  <div><h1 class="tl">What if you could just <span class="g">describe</span> what you want, in plain English?</h1></div>
 </div>` },
 
 { html: `<div class="wrap">
@@ -156,10 +159,9 @@ const CONTENT = [
   <p class="small center" style="margin-top:.8em">▶ Tap to watch: Meet Vecura (YouTube)</p>
 </div>` },
 
-{ html: `<div class="wrap" style="position:relative">
-  <img class="mascot" src="assets/image8.png" style="right:1%;bottom:0;width:min(26vw,300px)">
+{ html: `<div class="wrap">
   <h2 class="t">WHAT YOU CAN DO ON VECURA</h2>
-  <div class="card f" style="max-width:860px;margin:0 auto">
+  <div class="card f" style="max-width:900px;margin:0 auto">
     <ul class="lead" style="margin:0;padding-left:1.1em;line-height:1.9">
       <li>Predict protein structures</li><li>Run molecular docking</li><li>Design antibodies</li>
       <li>Optimize molecules</li><li>Build agentic workflows with the built-in AI agent</li><li>Explore 400+ tools and models</li>
@@ -201,10 +203,9 @@ const CONTENT = [
   <p class="small center" style="margin-top:.8em">▶ Tap to watch: Platform walkthrough (YouTube)</p>
 </div>` },
 
-{ html: `<div class="wrap" style="position:relative">
-  <img class="mascot" src="assets/image15.png" style="right:0;bottom:2%;width:min(20vw,230px)">
+{ html: `<div class="wrap">
   <h2 class="t">LET'S GET STARTED!</h2>
-  <div class="card w f" style="max-width:820px;margin:0 auto">
+  <div class="card w f" style="max-width:860px;margin:0 auto">
     <ul class="lead" style="margin:0;padding-left:1.1em;line-height:1.8">
       <li>Sign up to Vecura with your <span class="b">school email</span> (@apps.ipb.ac.id)</li>
       <li>Chat with the AI agent using the suggested prompts</li>
@@ -241,8 +242,7 @@ const CONTENT = [
   </div>
 </div>` },
 
-{ html: `<div class="wrap" style="position:relative">
-  <img class="mascot" src="assets/image19.png" style="right:0;bottom:-2%;width:min(18vw,200px)">
+{ html: `<div class="wrap">
   <h2 class="t">KEEP <span class="g">GOING</span></h2>
   <p class="center"><span class="pill f">Free resources from Vecura</span></p>
   <div class="grid g3" style="margin-top:1.2em">
@@ -265,18 +265,19 @@ const CONTENT = [
   </div>
 </div>` },
 
-{ html: `<div class="wrap center" style="position:relative">
-  <img class="mascot" src="assets/image6.png" style="left:50%;transform:translateX(-50%);bottom:-2%;width:min(26vw,280px);opacity:.9">
+{ html: `<div class="wrap center">
   <h1 style="font-size:clamp(36px,8vw,86px)">QUESTIONS?</h1>
   <p class="lead f" style="margin-top:.6em">Ask anything, there are no silly questions.</p>
+  <img src="assets/image6.png" style="width:min(24vw,240px);margin-top:clamp(10px,2vw,28px)">
 </div>` },
 
-{ html: `<div class="wrap" style="position:relative">
-  <img class="mascot" src="assets/image4.png" style="right:8%;top:4%;width:min(26vw,300px)">
-  <img class="mascot" src="assets/image6.png" style="right:2%;bottom:4%;width:min(26vw,320px)">
+{ html: `<div class="wrap split">
+  <div>
   <h1 class="g" style="font-size:clamp(44px,9vw,110px)">Thank you</h1>
   <p class="lead" style="margin-top:.4em"><i>from Muhammad Dandy Nugraha · Vecura Campus Friend 2026</i></p>
   <p style="margin-top:.8em;font-family:ui-monospace,Menlo,monospace;color:var(--bright);font-weight:600">Referral code: ${REF}</p>
   <p class="small" style="margin-top:.6em">@Vecura · #VecuraCampusFriends · #VecuraAmbassador</p>
+  </div>
+  <div class="art"><img src="assets/image4.png" class="deco"><img src="assets/image6.png"></div>
 </div>` },
 ];

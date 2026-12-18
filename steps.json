@@ -10,8 +10,6 @@
   "id": "p02",
   "kind": "desk",
   "img": "p02.jpg",
-  "w": 450,
-  "h": 552,
   "title": "Create your account",
   "text": "Type your **school email** (@apps.ipb.ac.id) and a password, then tap **Create account**.",
   "tip": "School email matters: it is what makes your sign-up count.",
@@ -35,14 +33,12 @@
     ]
    }
   ],
-  "zoom": "p02_zoom.jpg"
+  "zoomIndex": 1
  },
  {
   "id": "p03",
   "kind": "phone",
   "img": "p03.jpg",
-  "w": 720,
-  "h": 1097,
   "title": "Verify your email",
   "text": "Open Gmail, find the email from **Vecura** and tap **Verify email**.",
   "tip": "Not there? Check Spam or Promotions.",
@@ -57,14 +53,12 @@
     ]
    }
   ],
-  "zoom": "p03_zoom.jpg"
+  "zoomIndex": 0
  },
  {
   "id": "p04",
   "kind": "phone",
   "img": "p04.jpg",
-  "w": 720,
-  "h": 1177,
   "title": "Your full name",
   "text": "Type your **full name**, then tap **Next**.",
   "tip": "About one minute in total.",
@@ -88,14 +82,12 @@
     ]
    }
   ],
-  "zoom": null
+  "zoomIndex": 0
  },
  {
   "id": "p05",
   "kind": "phone",
   "img": "p05.jpg",
-  "w": 720,
-  "h": 1177,
   "title": "Where do you work?",
   "text": "Type **IPB University**, then tap **Next**.",
   "tip": "Students: just write your university.",
@@ -119,14 +111,12 @@
     ]
    }
   ],
-  "zoom": null
+  "zoomIndex": 0
  },
  {
   "id": "p06",
   "kind": "phone",
   "img": "p06.jpg",
-  "w": 720,
-  "h": 1177,
   "title": "What's your role?",
   "text": "Type **Undergraduate student** in the box, or tap the closest chip. Then **Next**.",
   "tip": "There is no wrong answer here.",
@@ -150,14 +140,12 @@
     ]
    }
   ],
-  "zoom": null
+  "zoomIndex": 0
  },
  {
   "id": "p07",
   "kind": "phone",
   "img": "p07.jpg",
-  "w": 720,
-  "h": 1177,
   "title": "What are you working on?",
   "text": "Tap the goal closest to yours. For docking: **1 \u00b7 Finding compounds that bind a target**.",
   "tip": "Here the screenshot shows option 2, protein structure. Both are fine.",
@@ -181,14 +169,12 @@
     ]
    }
   ],
-  "zoom": null
+  "zoomIndex": 0
  },
  {
   "id": "p08",
   "kind": "phone",
   "img": "p08.jpg",
-  "w": 720,
-  "h": 1177,
   "title": "Where does this fit?",
   "text": "Thesis work? Tap **2 \u00b7 A single task someone asked me for**. Just exploring? Pick **Learning the method**.",
   "tip": "Scroll down to find Next.",
@@ -203,14 +189,12 @@
     ]
    }
   ],
-  "zoom": null
+  "zoomIndex": 0
  },
  {
   "id": "p09",
   "kind": "phone",
   "img": "p09.jpg",
-  "w": 720,
-  "h": 1177,
   "title": "Your workspace is ready",
   "text": "Vecura creates a personal workspace for you. Tap **Next**.",
   "tip": "Free plan: 50,000 tokens that reset every 30 days.",
@@ -234,14 +218,12 @@
     ]
    }
   ],
-  "zoom": null
+  "zoomIndex": 0
  },
  {
   "id": "p10",
   "kind": "phone",
   "img": "p10.jpg",
-  "w": 720,
-  "h": 1177,
   "title": "Enter the referral code",
   "text": "Tap **Referral**, type **MUHAMMADDANDY-VCF26**, scroll down and tap **Finish**.",
   "tip": "With the code you get 50,000 bonus tokens for your first month.",
@@ -265,6 +247,6 @@
     ]
    }
   ],
-  "zoom": "p10_zoom.jpg"
+  "zoomIndex": 1
  }
 ]

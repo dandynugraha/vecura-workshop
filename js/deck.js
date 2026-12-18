@@ -20,7 +20,8 @@
   /* ---------------- content slides ---------------- */
   CONTENT.forEach(c => {
     if (c.type === 'steps') { STEPS.forEach((st, i) => add('', stepHTML(st, i))); return; }
-    add(c.cls || '', c.html);
+    const sl = add(c.cls || '', c.html);
+    if (c.dock) sl.dataset.dockAt = 'end';
   });
 
   function stepHTML(st, i) {
@@ -33,10 +34,21 @@
           <div class="center"><b class="tl">app.vecura.com/signup</b></div>
         </div>`;
     } else {
+      const tg = st.targets || [];
+      const zi = st.zoomIndex != null ? st.zoomIndex : 0;
+      const z = tg[zi];
+      const ox = z ? (z.box[0] + z.box[2]) / 2 : 50, oy = z ? (z.box[1] + z.box[3]) / 2 : 50;
+      const bw = z ? Math.max(6, z.box[2] - z.box[0]) : 40, bh = z ? Math.max(4, z.box[3] - z.box[1]) : 20;
+      const scale = z ? Math.max(1.45, Math.min(2.4, 86 / bw, 62 / bh)) : 1.8;
+      const lim = (scale - 1) / (2 * scale) * 100;
+      const cl = v => Math.max(-lim, Math.min(lim, v));
       const inner = `<div class="shotwrap">
-          <img class="shot" src="assets/${st.img}" alt="${st.title}">
-          ${(st.targets || []).map((t, k) => box(t, k)).join('')}
-          ${st.zoom ? `<div class="zoom f ${zoomTop(st) ? 'top' : ''}" data-fr><span>CLOSE-UP</span><img src="assets/${st.zoom}" alt=""></div>` : ''}
+          <div class="zoomlayer" style="--z:${scale.toFixed(2)};--dx:${cl(50 - ox).toFixed(2)}%;--dy:${cl(50 - oy).toFixed(2)}%">
+            <img class="shot" src="assets/${st.img}" alt="${st.title}">
+            ${tg.map(t => hl(t)).join('')}
+          </div>
+          ${tg.map(t => tag(t)).join('')}
+          <div class="zt f" data-fr></div>
         </div>`;
       stage = st.kind === 'desk'
         ? `<div class="browser"><div class="bar"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></div>${inner}</div>`
@@ -54,21 +66,17 @@
     </div>`;
   }
 
-  function zoomTop(st) {
-    const t = (st.targets || [])[0];
-    const arr = (st.targets || []).map(x => x.box[3]);
-    return arr.length ? Math.max(...arr) > 55 : false;
-  }
-
-  function box(t) {
+  function hl(t) {
     const [x1, y1, x2, y2] = t.box;
-    const w = x2 - x1, h = y2 - y1;
-    const above = y1 > 14;                 // room above the box?
+    return `<div class="hl f" data-fr style="left:${x1}%;top:${y1}%;width:${x2 - x1}%;height:${y2 - y1}%"></div>`;
+  }
+  function tag(t) {
+    const [x1, y1, x2, y2] = t.box;
+    const above = y1 > 14;
     const vert = above ? `bottom:${100 - y1 + 1.5}%` : `top:${y2 + 1.5}%`;
     const horiz = x1 < 50 ? `left:${Math.max(1, x1)}%` : `right:${Math.max(1, 100 - x2)}%`;
     const mono = /^[A-Z0-9-]{10,}$/.test(t.label) ? ' mono' : '';
-    return `<div class="hl f" data-fr style="left:${x1}%;top:${y1}%;width:${w}%;height:${h}%"></div>
-            <div class="tag${mono} f" data-fr style="${vert};${horiz}">${t.label}</div>`;
+    return `<div class="tag${mono} f" data-fr style="${vert};${horiz}">${t.label}</div>`;
   }
 
   /* ---------------- engine ---------------- */
