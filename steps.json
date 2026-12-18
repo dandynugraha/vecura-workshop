@@ -1,252 +1,284 @@
 [
  {
-  "id": "p01",
-  "kind": "qr",
-  "title": "Open Vecura on your phone",
-  "text": "Scan the QR code, or type **app.vecura.com/signup** in your browser.",
-  "tip": "Use Chrome or any browser. No app to install."
- },
- {
-  "id": "p02",
+  "id": "d01",
   "kind": "desk",
-  "img": "p02.jpg",
-  "title": "Create your account",
-  "text": "Type your **school email** (@apps.ipb.ac.id) and a password, then tap **Create account**.",
-  "tip": "School email matters: it is what makes your sign-up count.",
+  "img": "d01.jpg",
+  "url": "vecura.com",
+  "title": "Buka vecura.com",
+  "text": "Ketik **vecura.com** di browser, lalu klik **Start discovering**.",
+  "tip": "Lihat bar hijau di atas? Akademisi terverifikasi dapat jatah token tambahan.",
   "targets": [
    {
-    "label": "School email",
+    "label": "Klik di sini",
     "box": [
-     8.444,
-     38.768,
-     91.333,
-     46.014
+     79.142,
+     7.788,
+     89.645,
+     12.773
+    ]
+   }
+  ],
+  "zoomIndex": 0
+ },
+ {
+  "id": "d02",
+  "kind": "desk",
+  "img": "d02.jpg",
+  "url": "app.vecura.com/signup",
+  "title": "Bikin akunnya",
+  "text": "Isi **email kampus** kamu, pilih password, lalu klik **Create account**.",
+  "tip": "Pakai email kampus ya. Itu yang bikin pendaftaran kamu terhitung dan membuka akses akademik.",
+  "targets": [
+   {
+    "label": "Email kampus",
+    "box": [
+     61.347,
+     45.364,
+     88.653,
+     51.987
     ]
    },
    {
-    "label": "Then tap",
+    "label": "Lalu klik",
     "box": [
-     8.444,
-     69.565,
-     91.333,
-     76.812
+     61.347,
+     73.51,
+     88.653,
+     80.132
     ]
    }
   ],
   "zoomIndex": 1
  },
  {
-  "id": "p03",
-  "kind": "phone",
-  "img": "p03.jpg",
-  "title": "Verify your email",
-  "text": "Open Gmail, find the email from **Vecura** and tap **Verify email**.",
-  "tip": "Not there? Check Spam or Promotions.",
+  "id": "d03",
+  "kind": "desk",
+  "img": "d03.jpg",
+  "url": "mail.google.com",
+  "title": "Verifikasi email",
+  "text": "Buka inbox, cari email dari **Vecura**, lalu klik **Verify email**.",
+  "tip": "Tidak ada di inbox? Cek folder Spam atau Promotions. Tautannya sekali pakai dan berlaku 48 jam.",
   "targets": [
    {
-    "label": "Tap",
+    "label": "Klik",
     "box": [
-     16.667,
-     45.883,
-     42.593,
-     51.656
+     35.212,
+     55.629,
+     41.654,
+     60.927
     ]
    }
   ],
   "zoomIndex": 0
  },
  {
-  "id": "p04",
-  "kind": "phone",
-  "img": "p04.jpg",
-  "title": "Your full name",
-  "text": "Type your **full name**, then tap **Next**.",
-  "tip": "About one minute in total.",
+  "id": "d04",
+  "kind": "desk",
+  "img": "d04.jpg",
+  "url": "app.vecura.com/onboarding",
+  "title": "Tulis nama lengkap",
+  "text": "Isi **nama lengkap** kamu, lalu tekan **Enter** atau klik **Next**.",
+  "tip": "Proses pengenalan ini singkat, sekitar satu menit saja.",
   "targets": [
    {
-    "label": "Your name",
+    "label": "Nama kamu",
     "box": [
-     6.944,
-     57.208,
-     93.056,
-     66.837
+     28.917,
+     54.636,
+     71.01,
+     64.073
     ]
    },
    {
     "label": "Next",
     "box": [
-     70.833,
-     71.368,
-     93.056,
-     77.598
+     65.227,
+     68.377,
+     71.01,
+     74.503
     ]
    }
   ],
   "zoomIndex": 0
  },
  {
-  "id": "p05",
-  "kind": "phone",
-  "img": "p05.jpg",
-  "title": "Where do you work?",
-  "text": "Type **IPB University**, then tap **Next**.",
-  "tip": "Students: just write your university.",
+  "id": "d05",
+  "kind": "desk",
+  "img": "d05.jpg",
+  "url": "app.vecura.com/onboarding",
+  "title": "Kamu dari mana?",
+  "text": "Ketik **IPB University**, lalu klik **Next**.",
+  "tip": "Kalau kamu mahasiswa, cukup tulis nama kampusnya.",
   "targets": [
    {
     "label": "IPB University",
     "box": [
-     6.944,
-     52.11,
-     93.056,
-     61.739
+     28.917,
+     50.993,
+     71.01,
+     60.43
     ]
    },
    {
     "label": "Next",
     "box": [
-     70.833,
-     65.987,
-     93.056,
-     72.501
+     65.227,
+     64.57,
+     71.01,
+     71.026
     ]
    }
   ],
   "zoomIndex": 0
  },
  {
-  "id": "p06",
-  "kind": "phone",
-  "img": "p06.jpg",
-  "title": "What's your role?",
-  "text": "Type **Undergraduate student** in the box, or tap the closest chip. Then **Next**.",
-  "tip": "There is no wrong answer here.",
+  "id": "d06",
+  "kind": "desk",
+  "img": "d06.jpg",
+  "url": "app.vecura.com/onboarding",
+  "title": "Peranmu apa?",
+  "text": "Tidak ada pilihan yang cocok? Ketik **Undergraduate student** di kotaknya, lalu tekan **Enter**.",
+  "tip": "Boleh juga pilih chip yang paling mendekati. Tidak ada jawaban yang salah di sini.",
   "targets": [
    {
-    "label": "Type your role",
+    "label": "Ketik peranmu",
     "box": [
-     6.944,
-     19.258,
-     93.056,
-     28.887
+     28.917,
+     35.099,
+     71.083,
+     44.702
     ]
    },
    {
     "label": "Next",
     "box": [
-     70.833,
-     89.493,
-     93.056,
-     96.29
+     65.227,
+     80.629,
+     71.01,
+     86.921
     ]
    }
   ],
   "zoomIndex": 0
  },
  {
-  "id": "p07",
-  "kind": "phone",
-  "img": "p07.jpg",
-  "title": "What are you working on?",
-  "text": "Tap the goal closest to yours. For docking: **1 \u00b7 Finding compounds that bind a target**.",
-  "tip": "Here the screenshot shows option 2, protein structure. Both are fine.",
+  "id": "d07",
+  "kind": "desk",
+  "img": "d07.jpg",
+  "url": "app.vecura.com/onboarding",
+  "title": "Lagi ngerjain apa?",
+  "text": "Untuk hari ini pilih **1 - Finding compounds that bind a target**. Itu docking.",
+  "tip": "Penasaran sama bentuk protein? Pilihan nomor 2 untuk prediksi struktur.",
   "targets": [
    {
-    "label": "Docking",
+    "label": "Ini docking",
     "box": [
-     6.944,
-     25.489,
-     93.056,
-     44.747
-    ]
-   },
-   {
-    "label": "Structure",
-    "box": [
-     6.944,
-     45.879,
-     93.056,
-     65.704
-    ]
-   }
-  ],
-  "zoomIndex": 0
- },
- {
-  "id": "p08",
-  "kind": "phone",
-  "img": "p08.jpg",
-  "title": "Where does this fit?",
-  "text": "Thesis work? Tap **2 \u00b7 A single task someone asked me for**. Just exploring? Pick **Learning the method**.",
-  "tip": "Scroll down to find Next.",
-  "targets": [
-   {
-    "label": "Thesis",
-    "box": [
-     6.944,
-     45.879,
-     93.056,
-     65.137
-    ]
-   }
-  ],
-  "zoomIndex": 0
- },
- {
-  "id": "p09",
-  "kind": "phone",
-  "img": "p09.jpg",
-  "title": "Your workspace is ready",
-  "text": "Vecura creates a personal workspace for you. Tap **Next**.",
-  "tip": "Free plan: 50,000 tokens that reset every 30 days.",
-  "targets": [
-   {
-    "label": "50K tokens",
-    "box": [
-     12.5,
-     81.563,
-     77.778,
-     86.661
+     32.796,
+     23.51,
+     66.471,
+     33.113
     ]
    },
    {
     "label": "Next",
     "box": [
-     70.833,
-     92.382,
-     93.056,
-     98.046
+     61.786,
+     93.046,
+     66.398,
+     98.013
     ]
    }
   ],
   "zoomIndex": 0
  },
  {
-  "id": "p10",
-  "kind": "phone",
-  "img": "p10.jpg",
-  "title": "Enter the referral code",
-  "text": "Tap **Referral**, type **MUHAMMADDANDY-VCF26**, scroll down and tap **Finish**.",
-  "tip": "With the code you get 50,000 bonus tokens for your first month.",
+  "id": "d08",
+  "kind": "desk",
+  "img": "d08.jpg",
+  "url": "app.vecura.com/onboarding",
+  "title": "Buat keperluan apa?",
+  "text": "Baru belajar? Pilih **3 - Learning the method**, lalu **Next**.",
+  "tip": "Lagi ngerjain bab skripsi? Pilihan nomor 2 juga cocok.",
   "targets": [
    {
-    "label": "Referral",
+    "label": "Belajar",
     "box": [
-     6.944,
+     33.163,
+     55.795,
      66.837,
-     93.056,
-     92.892
+     65.728
     ]
    },
+   {
+    "label": "Next",
+    "box": [
+     62.152,
+     80.464,
+     66.764,
+     85.43
+    ]
+   }
+  ],
+  "zoomIndex": 0
+ },
+ {
+  "id": "d09",
+  "kind": "desk",
+  "img": "d09.jpg",
+  "url": "app.vecura.com/onboarding",
+  "title": "Workspace kamu siap",
+  "text": "Vecura menyiapkan ruang kerja pribadi buat kamu. Klik **Next**.",
+  "tip": "Paket gratis: 50.000 token yang diisi ulang tiap 30 hari.",
+  "targets": [
+   {
+    "label": "50.000 token gratis",
+    "box": [
+     38.58,
+     67.053,
+     61.493,
+     70.861
+    ]
+   },
+   {
+    "label": "Next",
+    "box": [
+     62.152,
+     76.821,
+     66.764,
+     81.788
+    ]
+   }
+  ],
+  "zoomIndex": 0
+ },
+ {
+  "id": "d10",
+  "kind": "desk",
+  "img": "d10.jpg",
+  "url": "app.vecura.com/onboarding",
+  "title": "Masukkan kode referral",
+  "text": "Pilih **Referral**, ketik **MUHAMMADDANDY-VCF26**, lalu klik **Finish**.",
+  "tip": "Dengan kode ini kamu dapat tambahan 50.000 token di bulan pertama.",
+  "targets": [
    {
     "label": "MUHAMMADDANDY-VCF26",
     "box": [
-     12.5,
-     78.731,
-     87.037,
-     84.395
+     34.041,
+     70.199,
+     65.227,
+     75.828
+    ]
+   },
+   {
+    "label": "Finish",
+    "box": [
+     61.274,
+     93.046,
+     66.398,
+     98.013
     ]
    }
   ],
-  "zoomIndex": 1
+  "zoomIndex": 0
  }
 ]

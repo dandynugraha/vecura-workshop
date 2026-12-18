@@ -210,3 +210,47 @@ b,strong{font-weight:600}
   .lkwrap .grid.g2{grid-template-columns:1fr 1fr}
 }
 @media (max-height:560px){ .phone{height:72vh} }
+
+/* ---------- slide analogi gembok dan kunci ---------- */
+.stagebox{display:flex;flex-direction:column;justify-content:center}
+.lockart{position:relative;width:100%;max-width:520px;margin:0 auto;aspect-ratio:1/.8}
+.lockbody{position:absolute;right:6%;top:26%;width:42%;height:56%;border-radius:16px;
+  background:linear-gradient(160deg,#EAFBF3,#CFEFE1);border:5px solid var(--teal)}
+.lockbody::before{content:"";position:absolute;left:50%;top:-56%;transform:translateX(-50%);
+  width:56%;height:62%;border:11px solid var(--teal);border-bottom:none;border-radius:999px 999px 0 0}
+.hole{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:24%;height:40%;
+  background:var(--teal);border-radius:50% 50% 24% 24%}
+.mol{position:absolute;left:3%;width:24%;height:8.5%;border-radius:999px;background:var(--green);
+  opacity:0;transition:left .55s cubic-bezier(.5,-.3,.3,1.4),top .55s cubic-bezier(.5,-.3,.3,1.4),
+  width .5s ease,height .5s ease,opacity .4s ease,background .4s ease,transform .45s ease}
+.mol::after{content:"";position:absolute;right:-26%;top:14%;width:30%;height:72%;background:inherit;border-radius:3px}
+.mol.m1{top:8%}.mol.m2{top:25%}.mol.m3{top:42%}.mol.m4{top:59%}.mol.m5{top:76%}
+.s1 .mol{opacity:1}
+.s2 .mol{animation:tryfit 2s ease-in-out infinite}
+.s2 .mol.m2{animation-delay:.25s}.s2 .mol.m3{animation-delay:.5s}
+.s2 .mol.m4{animation-delay:.75s}.s2 .mol.m5{animation-delay:1s}
+@keyframes tryfit{0%,100%{transform:translateX(0) rotate(0)}
+  34%{transform:translateX(150%) rotate(0)}44%{transform:translateX(128%) rotate(-7deg)}
+  54%{transform:translateX(150%) rotate(5deg)}70%{transform:translateX(0) rotate(0)}}
+.s3 .mol{animation:none;transform:none;opacity:.16}
+.s3 .mol.good{opacity:1;left:66%;top:47%;width:14%;height:6.5%;background:var(--bright);
+  box-shadow:0 0 0 7px rgba(9,198,130,.22)}
+.klik{position:absolute;right:2%;top:10%;font-weight:700;color:var(--bright);
+  font-size:clamp(16px,2.4vw,28px);opacity:0;transform:scale(.6);transition:all .35s ease}
+.s3 .klik{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.s2 .mol{animation:none}}
+
+/* slide fitur: gambarnya lebih besar karena isinya padat */
+.step.wide{grid-template-columns:minmax(0,.82fr) minmax(0,1.5fr)}
+.step.wide .browser{width:min(100%,760px)}
+@media (max-width:860px){.step.wide{grid-template-columns:1fr}}
+
+/* di layar kecil, slide yang isinya panjang boleh digulir
+   supaya tidak ada yang terpotong di bawah */
+@media (max-width:900px){
+  .slide.live{overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:76px}
+  .slide.live .wrap{margin:0 auto}
+}
+@media (max-height:620px) and (min-width:901px){
+  .slide.live{overflow-y:auto;padding-bottom:70px}
+}
