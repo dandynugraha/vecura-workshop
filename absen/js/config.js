@@ -3,7 +3,7 @@
    The spreadsheet itself is NEVER referenced here: the script is bound to the
    sheet, so this file gives nobody a way to open it. */
 window.VCF_CONFIG = {
-  endpoint: 'PASTE_YOUR_APPS_SCRIPT_EXEC_URL_HERE',
+  endpoint: 'https://script.google.com/macros/s/AKfycbyif1pAxPMAkbvZQ6YRtVgsZ_62zilNti7gjDmsxN7cxv1Up8HDLjjOaRVfwxRpN9I/exec',
   referral: 'MUHAMMADDANDY-VCF26',
   events: [
     { id: 'ppm18', label: 'PPM Baitul Ilmi — 18 Desember 2026',
