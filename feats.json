@@ -1,0 +1,284 @@
+[
+ {
+  "id": "f01",
+  "kind": "desk",
+  "img": "f01.jpg",
+  "url": "app.vecura.com",
+  "title": "Agen AI: tempat kamu ngobrol",
+  "text": "Ini halaman depan setelah login. Kamu tinggal ketik maunya pakai bahasa biasa, agennya yang menyusun langkah kerjanya.",
+  "tip": "Ketik @ untuk memanggil tool, database, atau job tertentu langsung di dalam kalimat.",
+  "targets": [
+   {
+    "label": "Ketik maumu di sini",
+    "box": [
+     37.701,
+     23.252,
+     80.527,
+     52.972
+    ]
+   },
+   {
+    "label": "Mode kerja",
+    "box": [
+     37.482,
+     54.72,
+     62.592,
+     60.315
+    ]
+   },
+   {
+    "label": "Contoh tugas siap pakai",
+    "box": [
+     37.701,
+     62.238,
+     80.893,
+     94.406
+    ]
+   }
+  ],
+  "zoomIndex": 0
+ },
+ {
+  "id": "f02",
+  "kind": "desk",
+  "img": "f02.jpg",
+  "url": "app.vecura.com",
+  "title": "Pilih model dan kedalaman mikir",
+  "text": "Satu akun, banyak model AI. Kamu juga bisa atur seberapa dalam agennya berpikir sebelum menjawab.",
+  "tip": "Makin tinggi effort, makin teliti jawabannya, tapi makin banyak token yang terpakai.",
+  "targets": [
+   {
+    "label": "Atur kedalaman mikir",
+    "box": [
+     41.215,
+     55.594,
+     59.517,
+     60.839
+    ]
+   },
+   {
+    "label": "Beberapa model sekaligus",
+    "box": [
+     41.215,
+     69.93,
+     59.517,
+     98.776
+    ]
+   }
+  ],
+  "zoomIndex": 0
+ },
+ {
+  "id": "f03",
+  "kind": "desk",
+  "img": "f03.jpg",
+  "url": "app.vecura.com/artifacts",
+  "title": "Artifacts: semua hasil tersimpan",
+  "text": "Setiap file yang kamu upload dan setiap hasil yang dibuat agen masuk ke sini, lengkap dengan asal-usulnya.",
+  "tip": "Berguna waktu nulis skripsi: kamu bisa lacak hasil ini datang dari run yang mana.",
+  "targets": [
+   {
+    "label": "Files dan Canvas",
+    "box": [
+     21.523,
+     19.231,
+     30.747,
+     23.601
+    ]
+   },
+   {
+    "label": "Semua hasil kerja kamu",
+    "box": [
+     21.523,
+     32.343,
+     92.972,
+     46.329
+    ]
+   }
+  ],
+  "zoomIndex": 1
+ },
+ {
+  "id": "f04",
+  "kind": "desk",
+  "img": "f04.jpg",
+  "url": "app.vecura.com/knowledge",
+  "title": "Knowledge: ingatan si agen",
+  "text": "Upload paper, catatan, atau data kamu ke sini. Agennya akan ingat isinya di setiap percakapan berikutnya.",
+  "tip": "Ada dua laci: pribadi (cuma kamu) dan proyek (dibagi ke satu tim).",
+  "targets": [
+   {
+    "label": "Catatan pribadi",
+    "box": [
+     21.523,
+     23.601,
+     58.565,
+     83.042
+    ]
+   },
+   {
+    "label": "Catatan proyek bareng",
+    "box": [
+     60.981,
+     23.601,
+     89.458,
+     83.042
+    ]
+   }
+  ],
+  "zoomIndex": 0
+ },
+ {
+  "id": "f05",
+  "kind": "desk",
+  "img": "f05.jpg",
+  "url": "app.vecura.com/tools",
+  "title": "425 tool, satu tempat",
+  "text": "Semua tool bioinformatika dan kimia komputasi yang biasanya harus diinstal satu-satu, di sini tinggal dibuka.",
+  "tip": "Vecura juga merekomendasikan tool berdasarkan apa yang sedang kamu kerjakan.",
+  "targets": [
+   {
+    "label": "425 tool komputasi",
+    "box": [
+     21.523,
+     9.615,
+     45.388,
+     14.86
+    ]
+   },
+   {
+    "label": "Tiap tool punya halamannya",
+    "box": [
+     21.523,
+     28.846,
+     98.097,
+     75.175
+    ]
+   }
+  ],
+  "zoomIndex": 0
+ },
+ {
+  "id": "f06",
+  "kind": "desk",
+  "img": "f06.jpg",
+  "url": "app.vecura.com/workflow",
+  "title": "Workflows: rangkai jadi pipeline",
+  "text": "Kalau satu analisis perlu beberapa tool berurutan, rangkai sekali jadi workflow, lalu pakai ulang kapan saja.",
+  "tip": "Ada tombol Browse templates di kanan atas, jadi tidak perlu mulai dari nol.",
+  "targets": [
+   {
+    "label": "Workflow yang kamu punya",
+    "box": [
+     21.523,
+     25.35,
+     92.972,
+     37.587
+    ]
+   }
+  ],
+  "zoomIndex": 0
+ },
+ {
+  "id": "f07",
+  "kind": "desk",
+  "img": "f07.jpg",
+  "url": "app.vecura.com/history",
+  "title": "History: semua run terekam",
+  "text": "Tiap analisis yang pernah jalan tercatat lengkap dengan status dan durasinya. Tidak ada hasil yang hilang.",
+  "tip": "Durasinya kelihatan di sini. Docking lima senyawa tadi cuma 1 menit 10 detik.",
+  "targets": [
+   {
+    "label": "Riwayat semua analisis",
+    "box": [
+     21.523,
+     27.972,
+     92.972,
+     46.329
+    ]
+   }
+  ],
+  "zoomIndex": 0
+ },
+ {
+  "id": "f08",
+  "kind": "desk",
+  "img": "f08.jpg",
+  "url": "app.vecura.com",
+  "title": "Satu tombol ke mana saja",
+  "text": "Tekan Ctrl+K, lalu ketik apa yang kamu cari. Tool, chat, workflow, semuanya ketemu dari satu kotak.",
+  "tip": "Kebiasaan kecil yang bikin kerja jauh lebih cepat.",
+  "targets": [
+   {
+    "label": "Ctrl+K lalu ketik",
+    "box": [
+     30.747,
+     15.734,
+     71.376,
+     83.916
+    ]
+   }
+  ],
+  "zoomIndex": 0
+ },
+ {
+  "id": "f09",
+  "kind": "desk",
+  "img": "f09.jpg",
+  "url": "app.vecura.com/tools/hmmer",
+  "title": "Tanpa agen pun bisa",
+  "text": "Kalau kamu sudah tahu mau pakai tool apa, buka halaman toolnya langsung. Isi formnya, klik Run, selesai.",
+  "tip": "Contoh ini HMMER untuk mencari protein yang mirip. Tidak ada satu pun baris kode.",
+  "targets": [
+   {
+    "label": "Penjelasan singkat tiap tool",
+    "box": [
+     20.864,
+     15.734,
+     92.972,
+     26.224
+    ]
+   },
+   {
+    "label": "Isi form, lalu Run",
+    "box": [
+     20.864,
+     33.217,
+     40.264,
+     97.902
+    ]
+   }
+  ],
+  "zoomIndex": 1
+ },
+ {
+  "id": "f10",
+  "kind": "desk",
+  "img": "f10.jpg",
+  "url": "app.vecura.com/wetlab",
+  "title": "Asisten ikut ke mana-mana",
+  "text": "Panel asisten bisa dibuka di halaman mana pun, jadi kamu bisa tanya sambil melihat hasilnya.",
+  "tip": "Wet lab menyusul: nanti hasil komputasi bisa langsung disambung ke eksperimen laboratorium.",
+  "targets": [
+   {
+    "label": "Asisten nempel di samping",
+    "box": [
+     73.206,
+     10.49,
+     99.854,
+     97.902
+    ]
+   },
+   {
+    "label": "Wet lab segera hadir",
+    "box": [
+     27.818,
+     49.825,
+     47.584,
+     62.063
+    ]
+   }
+  ],
+  "zoomIndex": 0
+ }
+]
