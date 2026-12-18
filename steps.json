@@ -1,0 +1,270 @@
+[
+ {
+  "id": "p01",
+  "kind": "qr",
+  "title": "Open Vecura on your phone",
+  "text": "Scan the QR code, or type **app.vecura.com/signup** in your browser.",
+  "tip": "Use Chrome or any browser. No app to install."
+ },
+ {
+  "id": "p02",
+  "kind": "desk",
+  "img": "p02.jpg",
+  "w": 450,
+  "h": 552,
+  "title": "Create your account",
+  "text": "Type your **school email** (@apps.ipb.ac.id) and a password, then tap **Create account**.",
+  "tip": "School email matters: it is what makes your sign-up count.",
+  "targets": [
+   {
+    "label": "School email",
+    "box": [
+     8.444,
+     38.768,
+     91.333,
+     46.014
+    ]
+   },
+   {
+    "label": "Then tap",
+    "box": [
+     8.444,
+     69.565,
+     91.333,
+     76.812
+    ]
+   }
+  ],
+  "zoom": "p02_zoom.jpg"
+ },
+ {
+  "id": "p03",
+  "kind": "phone",
+  "img": "p03.jpg",
+  "w": 720,
+  "h": 1097,
+  "title": "Verify your email",
+  "text": "Open Gmail, find the email from **Vecura** and tap **Verify email**.",
+  "tip": "Not there? Check Spam or Promotions.",
+  "targets": [
+   {
+    "label": "Tap",
+    "box": [
+     16.667,
+     45.883,
+     42.593,
+     51.656
+    ]
+   }
+  ],
+  "zoom": "p03_zoom.jpg"
+ },
+ {
+  "id": "p04",
+  "kind": "phone",
+  "img": "p04.jpg",
+  "w": 720,
+  "h": 1177,
+  "title": "Your full name",
+  "text": "Type your **full name**, then tap **Next**.",
+  "tip": "About one minute in total.",
+  "targets": [
+   {
+    "label": "Your name",
+    "box": [
+     6.944,
+     57.208,
+     93.056,
+     66.837
+    ]
+   },
+   {
+    "label": "Next",
+    "box": [
+     70.833,
+     71.368,
+     93.056,
+     77.598
+    ]
+   }
+  ],
+  "zoom": null
+ },
+ {
+  "id": "p05",
+  "kind": "phone",
+  "img": "p05.jpg",
+  "w": 720,
+  "h": 1177,
+  "title": "Where do you work?",
+  "text": "Type **IPB University**, then tap **Next**.",
+  "tip": "Students: just write your university.",
+  "targets": [
+   {
+    "label": "IPB University",
+    "box": [
+     6.944,
+     52.11,
+     93.056,
+     61.739
+    ]
+   },
+   {
+    "label": "Next",
+    "box": [
+     70.833,
+     65.987,
+     93.056,
+     72.501
+    ]
+   }
+  ],
+  "zoom": null
+ },
+ {
+  "id": "p06",
+  "kind": "phone",
+  "img": "p06.jpg",
+  "w": 720,
+  "h": 1177,
+  "title": "What's your role?",
+  "text": "Type **Undergraduate student** in the box, or tap the closest chip. Then **Next**.",
+  "tip": "There is no wrong answer here.",
+  "targets": [
+   {
+    "label": "Type your role",
+    "box": [
+     6.944,
+     19.258,
+     93.056,
+     28.887
+    ]
+   },
+   {
+    "label": "Next",
+    "box": [
+     70.833,
+     89.493,
+     93.056,
+     96.29
+    ]
+   }
+  ],
+  "zoom": null
+ },
+ {
+  "id": "p07",
+  "kind": "phone",
+  "img": "p07.jpg",
+  "w": 720,
+  "h": 1177,
+  "title": "What are you working on?",
+  "text": "Tap the goal closest to yours. For docking: **1 \u00b7 Finding compounds that bind a target**.",
+  "tip": "Here the screenshot shows option 2, protein structure. Both are fine.",
+  "targets": [
+   {
+    "label": "Docking",
+    "box": [
+     6.944,
+     25.489,
+     93.056,
+     44.747
+    ]
+   },
+   {
+    "label": "Structure",
+    "box": [
+     6.944,
+     45.879,
+     93.056,
+     65.704
+    ]
+   }
+  ],
+  "zoom": null
+ },
+ {
+  "id": "p08",
+  "kind": "phone",
+  "img": "p08.jpg",
+  "w": 720,
+  "h": 1177,
+  "title": "Where does this fit?",
+  "text": "Thesis work? Tap **2 \u00b7 A single task someone asked me for**. Just exploring? Pick **Learning the method**.",
+  "tip": "Scroll down to find Next.",
+  "targets": [
+   {
+    "label": "Thesis",
+    "box": [
+     6.944,
+     45.879,
+     93.056,
+     65.137
+    ]
+   }
+  ],
+  "zoom": null
+ },
+ {
+  "id": "p09",
+  "kind": "phone",
+  "img": "p09.jpg",
+  "w": 720,
+  "h": 1177,
+  "title": "Your workspace is ready",
+  "text": "Vecura creates a personal workspace for you. Tap **Next**.",
+  "tip": "Free plan: 50,000 tokens that reset every 30 days.",
+  "targets": [
+   {
+    "label": "50K tokens",
+    "box": [
+     12.5,
+     81.563,
+     77.778,
+     86.661
+    ]
+   },
+   {
+    "label": "Next",
+    "box": [
+     70.833,
+     92.382,
+     93.056,
+     98.046
+    ]
+   }
+  ],
+  "zoom": null
+ },
+ {
+  "id": "p10",
+  "kind": "phone",
+  "img": "p10.jpg",
+  "w": 720,
+  "h": 1177,
+  "title": "Enter the referral code",
+  "text": "Tap **Referral**, type **MUHAMMADDANDY-VCF26**, scroll down and tap **Finish**.",
+  "tip": "With the code you get 50,000 bonus tokens for your first month.",
+  "targets": [
+   {
+    "label": "Referral",
+    "box": [
+     6.944,
+     66.837,
+     93.056,
+     92.892
+    ]
+   },
+   {
+    "label": "MUHAMMADDANDY-VCF26",
+    "box": [
+     12.5,
+     78.731,
+     87.037,
+     84.395
+    ]
+   }
+  ],
+  "zoom": "p10_zoom.jpg"
+ }
+]
