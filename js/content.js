@@ -5,10 +5,10 @@ const CONTENT = [
 { cls: 'hero', html: `<div class="wrap">
   <img class="mascot" src="assets/image4.png" style="right:6%;top:8%;width:min(22vw,230px)">
   <img class="mascot" src="assets/image6.png" style="right:1%;bottom:0;width:min(26vw,330px);opacity:.96">
-  <div class="kick f">Vecura Community Meetup in Bogor</div>
-  <h1 class="f">No-Code Docking <span>with AI</span></h1>
-  <p class="lead f" style="max-width:640px">How do we find a new medicine faster, and can we try it ourselves today?</p>
-  <p class="small f" style="margin-top:1.2em"><i>Hosted by Muhammad Dandy Nugraha, Vecura Campus Friend 2026 (student ambassador) · Bioinformatics, IPB University</i></p>
+  <div class="kick">Vecura Community Meetup in Bogor</div>
+  <h1>No-Code Docking <span>with AI</span></h1>
+  <p class="lead" style="max-width:640px">How do we find a new medicine faster, and can we try it ourselves today?</p>
+  <p class="small" style="margin-top:1.2em"><i>Hosted by Muhammad Dandy Nugraha, Vecura Campus Friend 2026 (student ambassador) · Bioinformatics, IPB University</i></p>
 </div>` },
 
 { html: `<div class="wrap">
