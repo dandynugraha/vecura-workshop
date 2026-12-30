@@ -42,13 +42,16 @@
       const z = tg[zi];
       const ox = z ? (z.box[0] + z.box[2]) / 2 : 50, oy = z ? (z.box[1] + z.box[3]) / 2 : 50;
       const bw = z ? Math.max(6, z.box[2] - z.box[0]) : 40, bh = z ? Math.max(4, z.box[3] - z.box[1]) : 20;
-      const scale = z ? Math.max(1.45, Math.min(3.0, 86 / bw, 62 / bh)) : 1.8;
+      // Zoomnya cuma sejauh yang masih memperlihatkan kotaknya utuh. Dulu ada
+      // batas bawah 1,45 yang memaksa kotak lebar jadi melebihi layar, sehingga
+      // yang kelihatan tinggal dua garis mendatar, bukan kotak.
+      const scale = z ? Math.max(1.05, Math.min(3.0, 86 / bw, 62 / bh)) : 1.8;
       const lim = (scale - 1) / (2 * scale) * 100;
       const cl = v => Math.max(-lim, Math.min(lim, v));
       const inner = `<div class="shotwrap">
           <div class="zoomlayer" style="--z:${scale.toFixed(2)};--dx:${cl(50 - ox).toFixed(2)}%;--dy:${cl(50 - oy).toFixed(2)}%">
             <img class="shot" src="assets/${st.img}" alt="${st.title}">
-            ${tg.map(t => hl(t)).join('')}
+            ${tg.map((t, k) => hl(t, k === zi)).join('')}
           </div>
           ${tg.map(t => tag(t)).join('')}
           <div class="zt f" data-fr></div>
@@ -69,12 +72,22 @@
     </div>`;
   }
 
-  function hl(t) {
-    const [x1, y1, x2, y2] = t.box;
-    return `<div class="hl f" data-fr style="left:${x1}%;top:${y1}%;width:${x2 - x1}%;height:${y2 - y1}%"></div>`;
+  /* Kotak sorotnya dilebarkan sedikit dulu. Kalau digambar pas di batas
+     targetnya, garis hijaunya jatuh persis di atas huruf di dalam screenshot,
+     apalagi setelah di-zoom. Dilebarkan begini garisnya duduk di sela kosong.
+     Lebarnya beda antara mendatar dan tegak karena gambarnya lebih lebar
+     daripada tinggi, jadi 1% mendatar tidak sama tebalnya dengan 1% tegak. */
+  function pad(box) {
+    const px = 0.95, py = 2.3;
+    return [Math.max(0, box[0] - px), Math.max(0, box[1] - py),
+            Math.min(100, box[2] + px), Math.min(100, box[3] + py)];
+  }
+  function hl(t, isZoom) {
+    const [x1, y1, x2, y2] = pad(t.box);
+    return `<div class="hl f${isZoom ? ' zoomtarget' : ''}" data-fr style="left:${x1}%;top:${y1}%;width:${x2 - x1}%;height:${y2 - y1}%"></div>`;
   }
   function tag(t) {
-    const [x1, y1, x2, y2] = t.box;
+    const [x1, y1, x2, y2] = pad(t.box);
     const above = y1 > 14;
     const vert = above ? `bottom:${100 - y1 + 1.5}%` : `top:${y2 + 1.5}%`;
     const horiz = x1 < 50 ? `left:${Math.max(1, x1)}%` : `right:${Math.max(1, 100 - x2)}%`;

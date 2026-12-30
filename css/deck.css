@@ -154,13 +154,17 @@ b,strong{font-weight:600}
   transition:transform .85s cubic-bezier(.3,.85,.3,1)}
 .shotwrap:has(.zt.on) .zoomlayer{transform:scale(var(--z,1.8)) translate(var(--dx,0),var(--dy,0))}
 .shotwrap:has(.zt.on) .tag{opacity:0;transform:translateY(-6px)}
-.shotwrap:has(.zt.on) .hl{border-width:1.4px;border-radius:5px;animation:none}
+.shotwrap:has(.zt.on) .hl{border-width:1.1px;border-radius:4px;animation:none;
+  box-shadow:0 0 0 .6px rgba(9,198,130,.35)}
+/* Begitu di-zoom, sisakan kotak yang memang jadi tujuan zoomnya. Kotak lain
+   ikut membesar dan garisnya jadi memotong tulisan di dalam screenshot. */
+.shotwrap:has(.zt.on) .hl:not(.zoomtarget){opacity:0}
 .zt{position:absolute;left:0;top:0;width:1px;height:1px;opacity:0}
 .shotwrap img.shot{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
 .browser .zoomlayer,.browser img.shot{height:auto}
 
 /* highlights */
-.hl{position:absolute;border:3px solid var(--bright);border-radius:12px;
+.hl{position:absolute;border:2.4px solid var(--bright);border-radius:10px;
   box-shadow:0 0 0 9999px rgba(3,24,20,0); opacity:0;transform:scale(1.12);
   transition:opacity .4s var(--ease),transform .4s var(--ease)}
 .hl.on{opacity:1;transform:none;animation:pulse 2.2s ease-in-out 0.4s infinite}
